@@ -1,0 +1,185 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "username": "travel_diaries",
+        "profilePic": "https://randomuser.me/api/portraits/women/44.jpg"
+      },
+      "imageUrl": "https://picsum.photos/id/1018/600/600",
+      "caption": "Exploring the mountains 🏔️ #wanderlust",
+      "likes": 120,
+      "comments": [
+        {
+          "username": "nature_lover",
+          "text": "Wow! Beautiful view!"
+        },
+        {
+          "username": "adventure_guy",
+          "text": "I want to go there!"
+        }
+      ],
+      "timestamp": "2025-08-13T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "foodie_life",
+        "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+      },
+      "imageUrl": "https://picsum.photos/id/292/600/600",
+      "caption": "Best ramen in town 🍜 #foodie",
+      "likes": 89,
+      "comments": [
+        {
+          "username": "chef_john",
+          "text": "Looks delicious!"
+        },
+        {
+          "username": "yum_yum",
+          "text": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-08-13T12:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "artsy_vibes",
+        "profilePic": "https://randomuser.me/api/portraits/women/65.jpg"
+      },
+      "imageUrl": "https://picsum.photos/id/870/600/600",
+      "caption": "Weekend sketching session 🎨 #artlife",
+      "likes": 150,
+      "comments": [
+        {
+          "username": "creative_mind",
+          "text": "Love the colors!"
+        },
+        {
+          "username": "sketch_master",
+          "text": "Amazing work!"
+        }
+      ],
+      "timestamp": "2025-08-13T10:00:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": [
+      "mukesh_k"
+    ],
+    "profileName": "Travel Diaries❤️",
+    "profilePic": "https://randomuser.me/api/portraits/women/44.jpg",
+    "profile_pic": [
+      "https://randomuser.me/api/portraits/women/44.jp"
+    ]
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "urban_explorer",
+      "profilePic": "https://randomuser.me/api/portraits/men/45.jpg"
+    },
+    {
+      "id": "2",
+      "username": "tech_snap",
+      "profilePic": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    {
+      "id": "3",
+      "username": "pet_paradise",
+      "profilePic": "https://randomuser.me/api/portraits/women/56.jpg"
+    },
+    {
+      "id": "4",
+      "username": "bookish_mind",
+      "profilePic": "https://randomuser.me/api/portraits/men/77.jpg"
+    },
+    {
+      "id": "5",
+      "username": "fitness_journey",
+      "profilePic": "https://randomuser.me/api/portraits/women/23.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "username": "travel_diaries",
+        "profilePic": "https://randomuser.me/api/portraits/women/44.jpg"
+      },
+      "storyImage": "https://picsum.photos/id/1015/400/700"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "foodie_life",
+        "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+      },
+      "storyImage": "https://picsum.photos/id/292/400/700"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "artsy_vibes",
+        "profilePic": "https://randomuser.me/api/portraits/women/65.jpg"
+      },
+      "storyImage": "https://picsum.photos/id/870/400/700"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "urban_explorer",
+        "profilePic": "https://randomuser.me/api/portraits/men/45.jpg"
+      },
+      "storyImage": "https://picsum.photos/id/1043/400/700"
+    },
+    {
+      "id": "5",
+      "user": {
+        "username": "pet_paradise",
+        "profilePic": "https://randomuser.me/api/portraits/women/56.jpg"
+      },
+      "storyImage": "https://picsum.photos/id/1025/400/700"
+    }
+  ],
+  "followers": [
+    {
+      "id": "u101",
+      "username": "nature_lover",
+      "fullName": "Aarav Mehta",
+      "profilePic": "https://randomuser.me/api/portraits/men/11.jpg",
+      "location": "Pune, India",
+      "followedSince": "2024-12-01T10:00:00Z",
+      "isFollowingBack": true
+    },
+    {
+      "id": "u103",
+      "username": "tech_snap",
+      "fullName": "Rohan Verma",
+      "profilePic": "https://randomuser.me/api/portraits/men/12.jpg",
+      "location": "Bangalore, India",
+      "followedSince": "2025-03-22T09:45:00Z",
+      "isFollowingBack": true
+    },
+    {
+      "id": "u104",
+      "username": "pet_paradise",
+      "fullName": "Yuki Tanaka",
+      "profilePic": "https://randomuser.me/api/portraits/women/56.jpg",
+      "location": "Tokyo, Japan",
+      "followedSince": "2025-05-10T17:20:00Z",
+      "isFollowingBack": false
+    },
+    {
+      "id": "u105",
+      "username": "bookish_mind",
+      "fullName": "Julien Moreau",
+      "profilePic": "https://randomuser.me/api/portraits/men/77.jpg",
+      "location": "Paris, France",
+      "followedSince": "2025-06-05T12:00:00Z",
+      "isFollowingBack": true
+    }
+  ]
+}
